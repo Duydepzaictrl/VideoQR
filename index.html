@@ -4,10 +4,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Video giới thiệu</title>
+
+<title>Hướng dẫn sử dụng thùng rác 3 ngăn</title>
 
 <style>
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
 body {
     margin: 0;
@@ -28,8 +31,9 @@ body {
 }
 
 h1 {
-    font-size: 25px;
+    font-size: clamp(21px, 4vw, 30px);
     margin-bottom: 25px;
+    line-height: 1.5;
 }
 
 .video {
@@ -37,6 +41,7 @@ h1 {
     aspect-ratio: 16 / 9;
     border-radius: 15px;
     overflow: hidden;
+    background: #000;
 }
 
 iframe {
@@ -45,30 +50,64 @@ iframe {
     border: 0;
 }
 
+button {
+    margin-top: 20px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #16a085;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
 p {
     color: #ccc;
-    font-size: 14px;
+    font-size: 15px;
+    margin-top: 20px;
 }
 </style>
 </head>
 
 <body>
+
 <div class="container">
 
-<h1>🎬Hướng dẫn sử dụng thùng rác 3 ngăn</h1>
+    <h1>🎬 HƯỚNG DẪN SỬ DỤNG THÙNG RÁC 3 NGĂN</h1>
 
-<div class="video">
+    <div class="video">
 
-<iframe
-    src="https://www.youtube.com/embed/6CEXzjBli9Y?autoplay=1&mute=0&playsinline=1&controls=1"
-    allow="autoplay; encrypted-media; picture-in-picture"
-    allowfullscreen>
-</iframe>
+        <iframe
+            id="youtubeVideo"
+            src="https://www.youtube.com/embed/6CEXzjBli9Y?autoplay=1&mute=0&playsinline=1&controls=1&cc_load_policy=0&iv_load_policy=3"
+            title="Hướng dẫn sử dụng thùng rác 3 ngăn"
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <button onclick="batTieng()">
+        🔊 BẬT ÂM THANH
+    </button>
+
+    <p>
+        Sản phẩm Tổ 1
+        <br>
+        Hãy cùng chung tay phân loại rác đúng cách!
+    </p>
 
 </div>
 
-<p>Sản phẩm tổ 1.</p>
+<script>
+function batTieng() {
+    const video = document.getElementById("youtubeVideo");
 
-</div>
+    video.src =
+        "https://www.youtube.com/embed/6CEXzjBli9Y?autoplay=1&mute=0&playsinline=1&controls=1";
+}
+</script>
+
 </body>
 </html>
